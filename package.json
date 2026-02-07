@@ -1,0 +1,44 @@
+{
+  "name": "bounty-email-alerts",
+  "version": "1.0.0",
+  "description": "Email notification system for bounty.owockibot.xyz bounty board",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "cron": "node dist/cron.js",
+    "cron:check": "node dist/cron.js check",
+    "cron:digest": "node dist/cron.js digest",
+    "test:email": "ts-node scripts/test-email.ts"
+  },
+  "keywords": [
+    "bounty",
+    "email",
+    "alerts",
+    "notifications"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16",
+    "uuid": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.12.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^6.4.17",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
